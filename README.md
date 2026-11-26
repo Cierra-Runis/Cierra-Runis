@@ -13,6 +13,6 @@
 
 ### 👋 Hey! Guys!
 
-I am interested in front-end and mobile application development.
+I am interested in almost everything related to programming.
 
-Here's my blog: [note-of-me.top](https://note-of-me.top), and you can access its [source code](https://github.com/Cierra-Runis/note-of-me.top).
+Here's my blog: [note-of-me.top](https://note-of-me.top/en), and you can access its [source code](https://github.com/Cierra-Runis/note-of-me.top).
