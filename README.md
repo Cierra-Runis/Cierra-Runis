@@ -7,7 +7,7 @@
   <picture>
     <source srcset="" media="(max-width: 48rem)" width="0" height="0"/>
     <source srcset="https://today-daikanwa.vercel.app/api/today?theme=dark" media="(prefers-color-scheme: dark)"/>
-    <img alt="今日の大漢和" title="今日の大漢和" src="https:/today-daikanwa.vercel.app/api/today?theme=light" align="right"/>
+    <img alt="今日の大漢和" title="今日の大漢和" src="https://today-daikanwa.vercel.app/api/today?theme=light" align="right"/>
   </picture>
 </a>
 
